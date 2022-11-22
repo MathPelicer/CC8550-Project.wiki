@@ -31,7 +31,22 @@
 
 ***
 
-|Caso de Uso     |      E3 - Buscar Aluno     |
+|Caso de Uso|E7 - Deletar Aluno   |
+|---|---|
+|Descrição|Pesquisa por alunos cadastradas no sistema    |
+|Ator(es)|Primário: Secretário    |
+|Prioridade|Alta    |
+|Risco|Baixo    |
+|Pre-condições / Suposições|1. Já existem alunoss cadastradas no sistema;<br>2. O secretário já sabe qual aluno e vai buscar e/ou algumas dados sobre ela;<br>3. O secretário está com o sistema iniciado na tela principal.    |
+|Trigger|O Secretário necessicita dos dados de um alunos;<br>Deleção de aluno;    |
+|Fluxo de Eventos|1. O Secretário seleciona a opção “Deletar alunos” no sistema;<br>2. O Sistema exibe a tela de deleção de alunos;<br>3. O Secretário fornece o id da aluno cadastrada no sistema;<br>4. O Secretário seleciona a opção “Deletar”;<br>5. O sistema confirma a deleção do aluno.    |
+|Fluxo Alternativo|3.a O secretário não sabe o número de identificação do alunos<br>3.b O secretário seleciona a opção de "Buscar alunos"<br>3.c O secretário preenche as informações que conhece sobre o aluno<br>3.d O sistema retorna uma lista de alunos referentes a pesquisa realizada pelo secretário<br>3.e O secretário encontra e seleciona o aluno desejada e obtém o número de identificação<br><br>4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos;<br>4.a.2 Retorna para o passo 3.    |
+|Pós-condições||
+|Requisitos não-funcionais relacionados|E3-1. Usabilidade<br>E3-2 Confiabilidade|
+
+***
+
+|Caso de Uso     |      E4 - Buscar Aluno     |
 |---|---|
 |Descrição|Pesquisa por alunos   cadastrados no sistema    |
 |Ator(es)|Primário: Secretário    |
@@ -47,7 +62,8 @@
 
 ***
 
-|Caso de Uso|E4 - Adicionar Professor     |
+
+|Caso de Uso|E5 - Adicionar Professor     |
 |---|---|
 |Descrição|Registra um professor   no sistema    |
 |Ator(es)|Primário: Secretário     Secundário: Professor    |
@@ -63,7 +79,7 @@
 
 ***
 
-|Caso de Uso|E5 – Atualizar Professor     |
+|Caso de Uso|E6 – Atualizar Professor     |
 |---|---|
 |Descrição|Atualiza os dados   pessoais de um professor previamente cadastrado no sistema.    |
 |Ator(es)|Primário: Secretário     Secundário: Professor    |
@@ -76,11 +92,27 @@
 |Pós-condições||
 |Requisitos não-funcionais relacionados|E1-1. Usabilidade<br>E1-2. Confiabilidade    |
 
+***
+
+
+|Caso de Uso|E7 - Deletar Professor     |
+|---|---|
+|Descrição|Pesquisa por professores cadastradas no sistema    |
+|Ator(es)|Primário: Secretário    |
+|Prioridade|Alta    |
+|Risco|Baixo    |
+|Pre-condições / Suposições|1. Já existem professores cadastradas no sistema;<br>2. O secretário já sabe qual professor e vai buscar e/ou algumas dados sobre ela;<br>3. O secretário está com o sistema iniciado na tela principal.    |
+|Trigger|O Secretário necessicita dos dados de um professor;<br>Deleção de professor;    |
+|Fluxo de Eventos|1. O Secretário seleciona a opção “Deletar professores” no sistema;<br>2. O Sistema exibe a tela de deleção de professores;<br>3. O Secretário fornece o id da professor cadastrada no sistema;<br>4. O Secretário seleciona a opção “Deletar”;<br>5. O sistema confirma a deleção da professor.    |
+|Fluxo Alternativo|3.a O secretário não sabe o número de identificação da professor<br>3.b O secretário seleciona a opção de "Buscar professor"<br>3.c O secretário preenche as informações que conhece sobre a professor<br>3.d O sistema retorna uma lista de professores referentes a pesquisa realizada pelo secretário<br>3.e O secretário encontra e seleciona a professor desejada e obtém o número de identificação<br><br>4.a.1 O Sistema informa que nenhum professor foi encontrada com os dados fornecidos;<br>4.a.2 Retorna para o passo 3.    |
+|Pós-condições||
+|Requisitos não-funcionais relacionados|E3-1. Usabilidade<br>E3-2 Confiabilidade|
+
 
 ***
 
 
-|Caso de Uso|E6 - Buscar Professor     |
+|Caso de Uso|E8 - Buscar Professor     |
 |---|---|
 |Descrição|Pesquisa por professores cadastrados no sistema    |
 |Ator(es)|Primário: Secretário    |
@@ -95,7 +127,7 @@
 
 ***
 
-|Caso de Uso|E7 - Adicionar Entidade     |
+|Caso de Uso|E9 - Adicionar Entidade     |
 |---|---|
 |Descrição|Registra uma Entidade   no sistema    |
 |Ator(es)|Primário: Secretário    |
@@ -111,7 +143,7 @@
 
 ***
 
-|Caso de Uso|E8 – Atualizar Entidade     |
+|Caso de Uso|E10 – Atualizar Entidade     |
 |---|---|
 |Descrição|Atualiza os dados de   uma Entidade previamente cadastrada no sistema.    |
 |Ator(es)|Primário: Secretário    |
@@ -126,7 +158,22 @@
 
 ***
 
-|Caso de Uso|E9 - Buscar Entidade     |
+|Caso de Uso|E11 - Deletar Entidade     |
+|---|---|
+|Descrição|Pesquisa por   entidades cadastradas no sistema    |
+|Ator(es)|Primário: Secretário    |
+|Prioridade|Alta    |
+|Risco|Baixo    |
+|Pre-condições / Suposições|1. Já existem entidades cadastradas no sistema;<br>2. O secretário já sabe qual entidade vai buscar e/ou algumas dados sobre ela;<br>3. O secretário está com o sistema iniciado na tela principal.    |
+|Trigger|O Secretário necessicita dos dados de um entidade;<br>Deleção de entidade;    |
+|Fluxo de Eventos|1. O Secretário seleciona a opção “Deletar Entidades” no sistema;<br>2. O Sistema exibe a tela de deleção de entidades;<br>3. O Secretário fornece o id da entidade cadastrada no sistema;<br>4. O Secretário seleciona a opção “Deletar”;<br>5. O sistema confirma a deleção da entidade.    |
+|Fluxo Alternativo|3.a O secretário não sabe o número de identificação da entidade<br>3.b O secretário seleciona a opção de "Buscar entidade"<br>3.c O secretário preenche as informações que conhece sobre a entidade<br>3.d O sistema retorna uma lista de entidades referentes a pesquisa realizada pelo secretário<br>3.e O secretário encontra e seleciona a entidade desejada e obtém o número de identificação<br><br>4.a.1 O Sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos;<br>4.a.2 Retorna para o passo 3.    |
+|Pós-condições||
+|Requisitos não-funcionais relacionados|E3-1. Usabilidade<br>E3-2 Confiabilidade|
+
+***
+
+|Caso de Uso|E12 - Buscar Entidade     |
 |---|---|
 |Descrição|Pesquisa por   entidades cadastradas no sistema    |
 |Ator(es)|Primário: Secretário    |
