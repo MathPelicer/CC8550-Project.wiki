@@ -31,7 +31,7 @@
 
 ***
 
-|Caso de Uso|E7 - Deletar Aluno   |
+|Caso de Uso|E3 - Deletar Aluno   |
 |---|---|
 |Descrição|Pesquisa por alunos cadastradas no sistema    |
 |Ator(es)|Primário: Secretário    |
