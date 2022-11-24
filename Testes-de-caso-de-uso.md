@@ -4,24 +4,169 @@ Para cada caso de uso existentes e documentados no projeto, há um documento que
 
 ## 1.1 - E1 Adicionar Aluno
 
-## 1.2 - E2 Buscar Aluno
+### Tabela de cenários de teste
+
+|Cenários|Fluxos|Fluxos alternativos|
+|---|---|---|
+|Cenário 1|Fluxo Principal||
+|Cenário 2|Fluxo Principal|Fluxo Alternativo 6.a|
+|Cenário 3|Fluxo Principal|Fluxo Alternativo 6.b|
+
+### Tabela de decisão
+
+### Roteiro de teste
+
+## 1.2 - E2 Atualizar Aluno
+
+### Tabela de cenários de teste
+
+|Cenários|Fluxos|Fluxos alternativos|
+|---|---|---|
+|Cenário 1|Fluxo Principal||
+|Cenário 2|Fluxo Principal|Fluxo Alternativo 3.a|
+|Cenário 3|Fluxo Principal|Fluxo Alternativo 6.a|
+|Cenário 4|Fluxo Principal|Fluxo Alternativo 6.b|
+
+### Tabela de decisão
+
+### Roteiro de teste
 
 ## 1.3 - E3 Deletar Aluno
 
-## 1.4 - E4 Atualizar Aluno
+### Tabela de cenários de teste
+
+|Cenários|Fluxos|Fluxos alternativos|
+|---|---|---|
+|Cenário 1|Fluxo Principal||
+|Cenário 2|Fluxo Principal|Fluxo Alternativo 3.a|
+|Cenário 3|Fluxo Principal|Fluxo Alternativo 4.a|
+
+### Tabela de decisão
+
+### Roteiro de teste
+
+## 1.4 - E4 Buscar Aluno
+
+### Tabela de cenários de teste
+
+|Cenários|Fluxos|Fluxos alternativos|
+|---|---|---|
+|Cenário 1|Fluxo Principal||
+|Cenário 2|Fluxo Principal|Fluxo Alternativo 4.a|
+
+### Tabela de decisão
+
+### Roteiro de teste
 
 ## 1.5 - E5 Adicionar Professor
 
-## 1.6 - E6 Buscar Professor
+### Tabela de cenários de teste
+
+|Cenários|Fluxos|Fluxos alternativos|
+|---|---|---|
+|Cenário 1|Fluxo Principal||
+|Cenário 2|Fluxo Principal|Fluxo Alternativo 4.4.a|
+|Cenário 3|Fluxo Principal|Fluxo Alternativo 7.a|
+|Cenário 4|Fluxo Principal|Fluxo Alternativo 7.b|
+
+### Tabela de decisão
+
+### Roteiro de teste
+
+## 1.6 - E6 Atualizar Professor
+
+### Tabela de cenários de teste
+
+|Cenários|Fluxos|Fluxos alternativos|
+|---|---|---|
+|Cenário 1|Fluxo Principal||
+|Cenário 2|Fluxo Principal|Fluxo Alternativo 3.a|
+|Cenário 3|Fluxo Principal|Fluxo Alternativo 6.a|
+|Cenário 4|Fluxo Principal|Fluxo Alternativo 6.b|
+
+### Tabela de decisão
+
+### Roteiro de teste
 
 ## 1.7 - E7 Deletar Professor
 
-## 1.8 - E8 Atualizar Professor
+### Tabela de cenários de teste
+
+|Cenários|Fluxos|Fluxos alternativos|
+|---|---|---|
+|Cenário 1|Fluxo Principal||
+|Cenário 2|Fluxo Principal|Fluxo Alternativo 3.a|
+|Cenário 3|Fluxo Principal|Fluxo Alternativo 4.a|
+
+### Tabela de decisão
+
+### Roteiro de teste
+
+## 1.8 - E8 Buscar Professor
+
+### Tabela de cenários de teste
+
+|Cenários|Fluxos|Fluxos alternativos|
+|---|---|---|
+|Cenário 1|Fluxo Principal||
+|Cenário 2|Fluxo Principal|Fluxo Alternativo 4.a|
+
+### Tabela de decisão
+
+### Roteiro de teste
 
 ## 1.9 - E9 Adicionar Entidade
 
-## 1.10 - E10 Buscar Entidade
+### Tabela de cenários de teste
+
+|Cenários|Fluxos|Fluxos alternativos|
+|---|---|---|
+|Cenário 1|Fluxo Principal||
+|Cenário 2|Fluxo Principal|Fluxo Alternativo 5.a|
+|Cenário 3|Fluxo Principal|Fluxo Alternativo 5.b|
+
+### Tabela de decisão
+
+### Roteiro de teste
+
+## 1.10 - E10 Atualizar Entidade
+
+### Tabela de cenários de teste
+
+|Cenários|Fluxos|Fluxos alternativos|
+|---|---|---|
+|Cenário 1|Fluxo Principal||
+|Cenário 2|Fluxo Principal|Fluxo Alternativo 3.a|
+|Cenário 3|Fluxo Principal|Fluxo Alternativo 6.a|
+|Cenário 4|Fluxo Principal|Fluxo Alternativo 6.b|
+
+### Tabela de decisão
+
+### Roteiro de teste
 
 ## 1.11 - E11 Deletar Entidade
 
-## 1.12 - E12 Atualizar Entidade
+### Tabela de cenários de teste
+
+|Cenários|Fluxos|Fluxos alternativos|
+|---|---|---|
+|Cenário 1|Fluxo Principal||
+|Cenário 2|Fluxo Principal|Fluxo Alternativo 3.a|
+|Cenário 3|Fluxo Principal|Fluxo Alternativo 4.a|
+
+### Tabela de decisão
+
+### Roteiro de teste
+
+## 1.12 - E12 Buscar Entidade
+
+### Tabela de cenários de teste
+
+|Cenários|Fluxos|Fluxos alternativos|
+|---|---|---|
+|Cenário 1|Fluxo Principal||
+|Cenário 2|Fluxo Principal|Fluxo Alternativo 4.a|
+
+### Tabela de decisão
+
+### Roteiro de teste
