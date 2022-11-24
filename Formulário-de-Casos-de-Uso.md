@@ -40,7 +40,7 @@
 |Pre-condições / Suposições|1. Já existem alunoss cadastradas no sistema;<br>2. O secretário já sabe qual aluno e vai buscar e/ou algumas dados sobre ela;<br>3. O secretário está com o sistema iniciado na tela principal.    |
 |Trigger|O Secretário necessicita dos dados de um alunos;<br>Deleção de aluno;    |
 |Fluxo de Eventos|1. O Secretário seleciona a opção “Deletar alunos” no sistema;<br>2. O Sistema exibe a tela de deleção de alunos;<br>3. O Secretário fornece o id da aluno cadastrada no sistema;<br>4. O Secretário seleciona a opção “Deletar”;<br>5. O sistema confirma a deleção do aluno.    |
-|Fluxo Alternativo|3.a O secretário não sabe o número de identificação do alunos<br>3.b O secretário seleciona a opção de "Buscar alunos"<br>3.c O secretário preenche as informações que conhece sobre o aluno<br>3.d O sistema retorna uma lista de alunos referentes a pesquisa realizada pelo secretário<br>3.e O secretário encontra e seleciona o aluno desejada e obtém o número de identificação<br><br>4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos;<br>4.a.2 Retorna para o passo 3.    |
+|Fluxo Alternativo|3.a.1 O secretário não sabe o número de identificação do alunos<br>3.a.2 O secretário seleciona a opção de "Buscar alunos"<br>3.a.3 O secretário preenche as informações que conhece sobre o aluno<br>3.a.4 O sistema retorna uma lista de alunos referentes a pesquisa realizada pelo secretário<br>3.a.5 O secretário encontra e seleciona o aluno desejada e obtém o número de identificação<br><br>4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos;<br>4.a.2 Retorna para o passo 3.    |
 |Pós-condições||
 |Requisitos não-funcionais relacionados|E3-1. Usabilidade<br>E3-2 Confiabilidade|
 
