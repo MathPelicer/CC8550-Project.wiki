@@ -14,7 +14,111 @@ Para cada caso de uso existentes e documentados no projeto, há um documento que
 
 ### Tabela de decisão
 
+||Cenário 01 |Cenário 02 |Cenário 03|
+|:----|:----|:----|:----|
+|Nome         |Válido |Válido |Válido|
+|Registro CBJ |Válido |Válido |Válido|
+|CPF          |Válido |Inválido |Válido|
+|E-mail       |Válido |Válido |Válido|
+|Data de Nascimento |Válido |Válido |Não preenchido|
+|RG           |Válido |Válido |Válido|
+|Fone 1       |Válido |Válido |Válido|
+|Fone 2       |Válido |Válido |Válido|
+|Endereço     |Válido |Válido |Válido|
+|Professor    |Válido |Válido |Válido|
+|Entidade     |Válido |Válido |Válido|
+|Resultado    |Aluno cadastrado com sucesso |Erro: Informa dados inválidos e requer correção |Erro: Informa dados não preenchidos e requer inserção|
+
+
 ### Roteiro de teste
+
+Deve haver pelo menos 1 professor e 1 entidade cadastradas previamente no sistema
+
+Professor:
+- Sérgio Pírez
+- Registro CBJ = 11
+
+Entidade:
+- Head Bull
+
+#### **Cenário 1**
+
+1. Garantir que o sistema está na tela inicial.
+2. Garantir que professor e entidade foram cadastrados no sistema previamente e corretamente
+3. Selecionar a opção de cadastro de alunos.
+4. Ao acessar o formulário de cadastros dos alunos:
+> - Verificar se todos os campos estão vazios
+> - Preencher "Nome" = "Pierre Gaslindo"
+> - Preencher "Registro CBJ" = 10
+> - Preencher "CPF" = 234.587.246-22
+> - Preencher "E-mail" = [pierre_gaslindo@gmail.com](mailto:pierre_gaslindo@gmail.com)
+> - Preencher "Data de Nascimento" = 15/12/2022
+> - Preencher "RG" = 58.357.798-X
+> - Preencher "Órgão Expedidor" = SSP
+> - Preencher "Fone 1" = 11 998234674
+> - Preencher "Fone 2" = 11 955776893
+> - Preencher "Rua" = Rua Dona Escolástica
+> - Preencher "Número" = 365
+> - Preencher "Bairro" = Vila Matilde
+> - Preencher "Cidade" = São Paulo
+> - Preencher "Estado" = São Paulo
+> - Preencher "CEP" = 09112-280
+> - Selecionar "Professor" = Sérgio Pírez
+> - Selecionar "Entidade" = HeadBull
+
+#### **Cenário 2**
+
+1. Garantir que o sistema está na tela inicial.
+2. Garantir que professor e entidade foram cadastrados no sistema previamente e corretamente
+3. Selecionar a opção de cadastro de alunos.
+4. Ao acessar o formulário de cadastros dos alunos:
+> - Verificar se todos os campos estão vazios
+> - Preencher "Nome" = "Pierre Gaslindo"
+> - Preencher "Registro CBJ" = 10
+> - Preencher "CPF" = 123.123.123-12
+> - Preencher "E-mail" = [pierre_gaslindo@gmail.com](mailto:pierre_gaslindo@gmail.com)
+> - Preencher "Data de Nascimento" = 15/12/2022
+> - Preencher "RG" = 58.357.798-X
+> - Preencher "Órgão Expedidor" = SSP
+> - Preencher "Fone 1" = 11 998234674
+> - Preencher "Fone 2" = 11 955776893
+> - Preencher "Rua" = Rua Dona Escolástica
+> - Preencher "Número" = 365
+> - Preencher "Bairro" = Vila Matilde
+> - Preencher "Cidade" = São Paulo
+> - Preencher "Estado" = São Paulo
+> - Preencher "CEP" = 09112-280
+> - Selecionar "Professor" = Sérgio Pírez
+> - Selecionar "Entidade" = HeadBull
+
+5. Verificar mensagem de erro do sistema para informação inválida e pedido de correção.
+
+#### **Cenário 3**
+
+1. Garantir que o sistema está na tela inicial.
+2. Garantir que professor e entidade foram cadastrados no sistema previamente e corretamente
+3. Selecionar a opção de cadastro de alunos.
+4. Ao acessar o formulário de cadastros dos alunos:
+> - Verificar se todos os campos estão vazios
+> - Preencher "Nome" = "Pierre Gaslindo"
+> - Preencher "Registro CBJ" = 10
+> - Preencher "CPF" = 123.123.123-12
+> - Preencher "E-mail" = [pierre_gaslindo@gmail.com](mailto:pierre_gaslindo@gmail.com)
+> - Preencher "Data de Nascimento" = 
+> - Preencher "RG" = 58.357.798-X
+> - Preencher "Órgão Expedidor" = SSP
+> - Preencher "Fone 1" = 11 998234674
+> - Preencher "Fone 2" = 11 955776893
+> - Preencher "Rua" = Rua Dona Escolástica
+> - Preencher "Número" = 365
+> - Preencher "Bairro" = Vila Matilde
+> - Preencher "Cidade" = São Paulo
+> - Preencher "Estado" = São Paulo
+> - Preencher "CEP" = 09112-280
+> - Selecionar "Professor" = Sérgio Pírez
+> - Selecionar "Entidade" = HeadBull
+
+5. Verificar mensagem de erro do sistema para informação não preenchida e pedido de correção.
 
 ## 1.2 - E2 Atualizar Aluno
 
