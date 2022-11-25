@@ -39,7 +39,7 @@ Professor:
 - Registro CBJ = 11
 
 Entidade:
-- Head Bull
+- HeadBull
 
 #### **Cenário 1**
 
@@ -133,7 +133,66 @@ Entidade:
 
 ### Tabela de decisão
 
+||Cenário 01 |Cenário 02 |Cenário 03| Cenário 04| 
+|:----|:----|:----|:----|:----|
+|Nome         |Válido |Válido |Válido |Não preenchido |
+|Registro CBJ |Válido |Inválido|Não preenchido| Válido|
+|Resultado |Aluno atualizado|Aluno atualizado| Erro: Informações inválidas|Erro: Dados não inseridos|
+
 ### Roteiro de teste
+
+Deve haver pelo menos um aluno cadastrado previamente
+
+#### **Cenário 1**
+
+1. Garantir que o sistema está na tela inicial.
+2. Garantir que aluno foi cadastrado no sistema previamente e corretamente
+3. Selecionar a opção de atualização de alunos.
+4. Ao acessar o formulário de atualização dos alunos:
+> - Verificar se todos os campos estão vazios
+> - Preencher "Nome" = "Pierre Gaslindo"
+> - Preencher "Registro CBJ" = 19
+5. Verificar mensagem de sucesso para atualização de aluno
+
+#### **Cenário 2**
+
+1. Garantir que o sistema está na tela inicial.
+2. Garantir que aluno foi cadastrado no sistema previamente e corretamente
+3. Selecionar a opção de atualização de alunos.
+4. Ao acessar o formulário de atualização dos alunos:
+> - Verificar se todos os campos estão vazios
+> - Selecionar opção "Buscar aluno"
+> - - Preencher "Registro CBJ" = 19
+> - - Verificar se os campos estão vazios
+> - - Digitar Nome = "Pierre Gaslindo"
+> - - Verificar se o aluno foi encontrado
+> - - Selecionar aluno encontrado
+> - Após o formulário de atualização abrir:
+> - Digitar Nome = "Pierre Gaslindo"
+> - Selecionar opção "Atualizar Dados"
+5. Verificar mensagem de sucesso para atualização de aluno
+
+#### **Cenário 3**
+
+1. Garantir que o sistema está na tela inicial.
+2. Garantir que aluno foi cadastrado no sistema previamente e corretamente
+3. Selecionar a opção de atualização de alunos.
+4. Ao acessar o formulário de atualização dos alunos:
+> - Verificar se todos os campos estão vazios
+> - Preencher "Nome" = "Pierre Gaslindo"
+> - Preencher "Registro CBJ" = 1010
+5. Verificar mensagem de erro de dados inválidos
+
+#### **Cenário 4**
+
+1. Garantir que o sistema está na tela inicial.
+2. Garantir que aluno foi cadastrado no sistema previamente e corretamente
+3. Selecionar a opção de atualização de alunos.
+4. Ao acessar o formulário de atualização dos alunos:
+> - Verificar se todos os campos estão vazios
+> - Preencher "Nome" = ""
+> - Preencher "Registro CBJ" = 10
+5. Verificar mensagem de erro de dados não preenchidos
 
 ## 1.3 - E3 Deletar Aluno
 
@@ -160,7 +219,41 @@ Entidade:
 
 ### Tabela de decisão
 
+||Cenário 01 |Cenário 02 |
+|:----|:----|:----|
+|Nome         |Válido |Válido |
+|Registro CBJ |Válido |Não preenchido|
+|Resultado |Aluno encontrado|Erro: Aluno não encontrado|
+
 ### Roteiro de teste
+
+Deve haver pelo menos um aluno cadastrado previamente
+
+Aluno:
+- Nome = Pierre Gaslindo
+- Registro CBJ = 10
+
+#### **Cenário 1**
+
+1. Garantir que o sistema está na tela inicial.
+2. Garantir que aluno foi cadastrado no sistema previamente e corretamente
+3. Selecionar a opção de Busca de alunos.
+4. Ao acessar o formulário de busca dos alunos:
+> - Verificar se todos os campos estão vazios
+> - Preencher "Nome" = "Pierre Gaslindo"
+> - Preencher "Registro CBJ" = 10
+5. Verificar mensagem de sucesso para busca de aluno
+
+#### **Cenário 2**
+
+1. Garantir que o sistema está na tela inicial.
+2. Garantir que aluno foi cadastrado no sistema previamente e corretamente
+3. Selecionar a opção de Busca de alunos.
+4. Ao acessar o formulário de cadastros dos alunos:
+> - Verificar se todos os campos estão vazios
+> - Preencher "Nome" = "Pierre Gaslindo"
+> - Preencher "Registro CBJ" = ""
+5. Verificar mensagem de aluno não encontrado.
 
 ## 1.5 - E5 Adicionar Professor
 
